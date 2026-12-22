@@ -1,0 +1,98 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #eef2f5;
+  color: #1d2730;
+  line-height: 1.4;
+}
+
+.intestazione {
+  padding: 32px 24px;
+  text-align: center;
+}
+
+.intestazione p {
+  margin-top: 4px;
+  color: #5b6873;
+}
+
+.termostato {
+  max-width: 320px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  border-radius: 24px;
+  border-top: 8px solid #3fa56b;
+  background: #ffffff;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(29, 39, 48, 0.12);
+}
+
+.etichetta,
+.limiti {
+  color: #5b6873;
+  font-size: 0.9rem;
+}
+
+.valore {
+  margin-top: 8px;
+  font-size: 3.5rem;
+  font-weight: 700;
+}
+
+.messaggio {
+  margin-top: 4px;
+  font-weight: 700;
+  color: #3fa56b;
+}
+
+/* Colore del riquadro e del messaggio in base alla temperatura */
+.termostato.fresco {
+  border-top-color: #2f7fd1;
+}
+
+.termostato.fresco .messaggio {
+  color: #2f7fd1;
+}
+
+.termostato.caldo {
+  border-top-color: #d9541e;
+}
+
+.termostato.caldo .messaggio {
+  color: #d9541e;
+}
+
+.comandi {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin: 24px 0 16px;
+}
+
+.pulsante {
+  width: 64px;
+  height: 64px;
+  border: 0;
+  border-radius: 50%;
+  background: #1d2730;
+  color: #ffffff;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.pulsante:hover {
+  background: #36454f;
+}
+
+.pulsante:disabled {
+  background: #c5ccd2;
+  cursor: not-allowed;
+}

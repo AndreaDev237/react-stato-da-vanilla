@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Il rifugio Zampa Amica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="intestazione">
+    <h1>Il rifugio Zampa Amica</h1>
+    <p>Sei ospiti cercano casa</p>
+    <!-- Il numero dei preferiti lo aggiorna script.js -->
+    <p id="contatore-preferiti" class="contatore-preferiti">Non hai ancora scelto nessun preferito</p>
+  </header>
+
+  <main class="pagina">
+    <!-- I pulsanti degli animali li crea script.js -->
+    <nav class="elenco-animali" aria-label="Elenco degli animali">
+      <h2>Gli ospiti</h2>
+      <ul id="elenco-animali" class="lista-animali"></ul>
+    </nav>
+
+    <section class="scheda-animale">
+      <p id="scheda-vuota" class="scheda-vuota">Scegli un animale dall'elenco per conoscerlo.</p>
+
+      <!-- La scheda si riempie con l'animale scelto -->
+      <div id="scheda-dettaglio" hidden>
+        <p id="scheda-emoji" class="scheda-emoji"></p>
+        <h2 id="scheda-nome"></h2>
+        <p id="scheda-specie-eta" class="scheda-specie-eta"></p>
+        <p id="scheda-descrizione" class="scheda-descrizione"></p>
+
+        <button id="pulsante-preferito" class="pulsante-preferito" type="button"></button>
+
+        <div class="navigazione">
+          <button id="pulsante-precedente" class="pulsante-navigazione" type="button">← Precedente</button>
+          <button id="pulsante-successivo" class="pulsante-navigazione" type="button">Successivo →</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

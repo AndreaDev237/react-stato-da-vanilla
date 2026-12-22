@@ -1,0 +1,147 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #fdf4ec;
+  color: #3a2a20;
+  line-height: 1.4;
+}
+
+.intestazione {
+  padding: 32px 24px;
+  text-align: center;
+  background: #b5532f;
+  color: #ffffff;
+}
+
+.intestazione p {
+  margin-top: 4px;
+  color: #f8dccd;
+}
+
+.intestazione .contatore-preferiti {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #b5532f;
+  font-weight: 700;
+}
+
+.pagina {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+  max-width: 820px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+
+.elenco-animali h2 {
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+}
+
+.lista-animali {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pulsante-animale {
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 10px 12px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background: #ffffff;
+  color: inherit;
+  font-size: 1rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.pulsante-animale:hover {
+  border-color: #f0c2ab;
+}
+
+/* L'animale scelto nell'elenco */
+.pulsante-animale.scelto {
+  border-color: #b5532f;
+  background: #fbe3d6;
+  font-weight: 700;
+}
+
+.scheda-animale {
+  align-self: start;
+  padding: 32px 24px;
+  border-radius: 16px;
+  background: #ffffff;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(58, 42, 32, 0.1);
+}
+
+.scheda-vuota {
+  color: #8a7466;
+}
+
+.scheda-emoji {
+  font-size: 4rem;
+}
+
+.scheda-specie-eta {
+  margin-top: 4px;
+  color: #8a7466;
+}
+
+.scheda-descrizione {
+  margin: 16px auto 0;
+  max-width: 360px;
+}
+
+.pulsante-preferito,
+.pulsante-navigazione {
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pulsante-preferito {
+  margin-top: 20px;
+  border: 2px solid #b5532f;
+  background: #ffffff;
+  color: #b5532f;
+}
+
+.navigazione {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 24px;
+}
+
+.pulsante-navigazione {
+  border: 0;
+  background: #3a2a20;
+  color: #ffffff;
+}
+
+.pulsante-navigazione:disabled {
+  background: #e2d6cd;
+  color: #8a7466;
+  cursor: not-allowed;
+}
+
+@media (max-width: 560px) {
+  .pagina {
+    grid-template-columns: 1fr;
+  }
+}

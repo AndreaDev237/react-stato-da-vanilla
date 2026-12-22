@@ -1,0 +1,127 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #fbf7ee;
+  color: #2b2a26;
+  line-height: 1.4;
+}
+
+.intestazione {
+  padding: 32px 24px;
+  text-align: center;
+  background: #2f6b3a;
+  color: #ffffff;
+}
+
+.intestazione p {
+  margin-top: 4px;
+  color: #d4e8d6;
+}
+
+.contenitore {
+  max-width: 520px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.riepilogo {
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.conteggio {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.messaggio-finito {
+  margin-top: 8px;
+  padding: 8px;
+  border-radius: 8px;
+  background: #d4e8d6;
+  color: #2f6b3a;
+  font-weight: 700;
+}
+
+.elenco-prodotti {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.prodotto {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(43, 42, 38, 0.08);
+}
+
+.nome-prodotto {
+  font-weight: 700;
+}
+
+.reparto {
+  color: #7a7568;
+  font-size: 0.85rem;
+}
+
+/* Il prodotto già nel carrello si vede sbiadito e barrato */
+.prodotto.preso {
+  background: #f1eee5;
+}
+
+.prodotto.preso .nome-prodotto {
+  color: #7a7568;
+  text-decoration: line-through;
+}
+
+.pulsante-prodotto,
+.pulsante-togli {
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pulsante-prodotto {
+  background: #2f6b3a;
+  color: #ffffff;
+}
+
+.prodotto.preso .pulsante-prodotto {
+  background: #d8d3c4;
+  color: #2b2a26;
+}
+
+.lista-vuota {
+  padding: 24px;
+  text-align: center;
+  color: #7a7568;
+}
+
+.pulsante-togli {
+  display: block;
+  margin: 16px auto 0;
+  background: #c2462b;
+  color: #ffffff;
+}
+
+.pulsante-togli:disabled {
+  background: #d8d3c4;
+  color: #7a7568;
+  cursor: not-allowed;
+}

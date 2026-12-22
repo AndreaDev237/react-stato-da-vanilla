@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La lista della spesa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="intestazione">
+    <h1>La lista della spesa</h1>
+    <p>Sabato mattina al supermercato</p>
+  </header>
+
+  <main class="contenitore">
+    <!-- Il riepilogo, le righe e i messaggi li aggiorna script.js a ogni click -->
+    <section class="riepilogo">
+      <p id="conteggio" class="conteggio">Nel carrello 1 su 6</p>
+      <p id="messaggio-finito" class="messaggio-finito" hidden>Tutto preso: si va alla cassa!</p>
+    </section>
+
+    <ul id="elenco-prodotti" class="elenco-prodotti"></ul>
+
+    <p id="lista-vuota" class="lista-vuota" hidden>La lista è vuota: buona spesa la prossima volta!</p>
+
+    <button id="pulsante-togli-presi" class="pulsante-togli" type="button">Togli dalla lista quelli presi</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

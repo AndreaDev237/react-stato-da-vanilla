@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Il termostato di casa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="intestazione">
+    <h1>Il termostato di casa</h1>
+    <p>Soggiorno</p>
+  </header>
+
+  <!-- Numero, messaggio, colore e pulsanti spenti li aggiorna script.js a ogni click -->
+  <main id="termostato" class="termostato">
+    <p class="etichetta">Temperatura impostata</p>
+    <p id="valore-temperatura" class="valore">20 °C</p>
+    <p id="messaggio-comfort" class="messaggio">Si sta bene</p>
+
+    <div class="comandi">
+      <button id="pulsante-abbassa" class="pulsante" type="button" aria-label="Abbassa di un grado">−</button>
+      <button id="pulsante-alza" class="pulsante" type="button" aria-label="Alza di un grado">+</button>
+    </div>
+
+    <p class="limiti">Si regola da 16 a 26 °C</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
