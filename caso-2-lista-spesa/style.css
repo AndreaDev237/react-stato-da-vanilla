@@ -74,7 +74,7 @@ body {
 }
 
 .reparto {
-  color: #7a7568;
+  color: #625e52;
   font-size: 0.85rem;
 }
 
@@ -84,7 +84,7 @@ body {
 }
 
 .prodotto.preso .nome-prodotto {
-  color: #7a7568;
+  color: #625e52;
   text-decoration: line-through;
 }
 
@@ -110,7 +110,7 @@ body {
 .lista-vuota {
   padding: 24px;
   text-align: center;
-  color: #7a7568;
+  color: #625e52;
 }
 
 .pulsante-togli {
@@ -122,6 +122,6 @@ body {
 
 .pulsante-togli:disabled {
   background: #d8d3c4;
-  color: #7a7568;
+  color: #625e52;
   cursor: not-allowed;
 }

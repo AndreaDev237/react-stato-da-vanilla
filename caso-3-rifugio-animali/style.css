@@ -17,8 +17,12 @@ body {
 .intestazione {
   padding: 32px 24px;
   text-align: center;
-  background: #b5532f;
+  background: #9c4424;
   color: #ffffff;
+}
+
+.intestazione h1 {
+  font-size: 2rem;
 }
 
 .intestazione p {
@@ -32,7 +36,7 @@ body {
   padding: 4px 12px;
   border-radius: 999px;
   background: #ffffff;
-  color: #b5532f;
+  color: #9c4424;
   font-weight: 700;
 }
 
@@ -75,7 +79,7 @@ body {
 
 /* L'animale scelto nell'elenco */
 .pulsante-animale.scelto {
-  border-color: #b5532f;
+  border-color: #9c4424;
   background: #fbe3d6;
   font-weight: 700;
 }
@@ -90,7 +94,7 @@ body {
 }
 
 .scheda-vuota {
-  color: #8a7466;
+  color: #6e5a4d;
 }
 
 .scheda-emoji {
@@ -99,7 +103,7 @@ body {
 
 .scheda-specie-eta {
   margin-top: 4px;
-  color: #8a7466;
+  color: #6e5a4d;
 }
 
 .scheda-descrizione {
@@ -117,9 +121,9 @@ body {
 
 .pulsante-preferito {
   margin-top: 20px;
-  border: 2px solid #b5532f;
+  border: 2px solid #9c4424;
   background: #ffffff;
-  color: #b5532f;
+  color: #9c4424;
 }
 
 .navigazione {
@@ -136,7 +140,7 @@ body {
 
 .pulsante-navigazione:disabled {
   background: #e2d6cd;
-  color: #8a7466;
+  color: #6e5a4d;
   cursor: not-allowed;
 }
 

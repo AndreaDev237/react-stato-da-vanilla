@@ -29,7 +29,7 @@ body {
   margin: 0 auto;
   padding: 32px 24px;
   border-radius: 24px;
-  border-top: 8px solid #3fa56b;
+  border: 4px solid #2e7d4f;
   background: #ffffff;
   text-align: center;
   box-shadow: 0 8px 24px rgba(29, 39, 48, 0.12);
@@ -50,24 +50,24 @@ body {
 .messaggio {
   margin-top: 4px;
   font-weight: 700;
-  color: #3fa56b;
+  color: #2e7d4f;
 }
 
 /* Colore del riquadro e del messaggio in base alla temperatura */
 .termostato.fresco {
-  border-top-color: #2f7fd1;
+  border-color: #2468b0;
 }
 
 .termostato.fresco .messaggio {
-  color: #2f7fd1;
+  color: #2468b0;
 }
 
 .termostato.caldo {
-  border-top-color: #d9541e;
+  border-color: #b8441a;
 }
 
 .termostato.caldo .messaggio {
-  color: #d9541e;
+  color: #b8441a;
 }
 
 .comandi {
